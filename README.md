@@ -97,3 +97,4 @@ Skills:
 - TensorFlow
 - Python
 - Machine Learning
+- Natural Language Processing
